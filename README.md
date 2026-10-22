@@ -32,10 +32,9 @@ Attributse are defined in [comparator-autograder-lib](https://github.com/plclub/
 - `@[autogradedProof <points>]` where `<points>` is a number (supports scientific notation) or a reduced fraction. Tells the autograder to grade the theorem.
 - `@[autogradedHole]`: tells comparator that a definition is a [hole](https://github.com/leanprover/comparator/#definition-holes).
 
-## Running the demo
+## Running tests
 
 ```
-cd Demo
-lake build lean4export Challenge Solution
-COMPARATOR_LANDRUN=.lake/packages/comparator/scripts/fake-landrun.sh lake exe comparatorautograder
+lake build
+COMPARATOR_LANDRUN=$(realpath .lake/packages/comparator/scripts/fake-landrun.sh) COMPARATOR_LEAN4EXPORT=$(realpath .lake/packages/lean4export/.lake/build/bin/lean4export) lean --run runtests.lean
 ```
