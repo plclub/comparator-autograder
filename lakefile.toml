@@ -12,9 +12,9 @@ root = "Main"
 [[require]]
 name = "comparator-autograder-lib"
 git = "https://github.com/plclub/comparator-autograder-lib"
-rev = "v4.34.0"
+rev = "v4.35.0"
 
 [[require]]
 name = "comparator"
-git = "https://github.com/xhalo32/comparator"
-rev = "ignore-missing-4.34.0"
+git = "https://github.com/plclub/comparator"
+rev = "ignore-missing-4.35.0"
